@@ -193,6 +193,32 @@
     border-radius:8px;padding:2px 8px;font-size:13px;color:var(--ink-soft);white-space:nowrap;
   }
 
+  /* 단상 */
+  .dansang{margin-top:44px}
+  .dansang-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:6px}
+  .dansang-head h2{
+    font-family:"Gowun Batang","Noto Serif KR",serif;font-size:clamp(26px,4vw,34px);
+    margin:0;font-weight:700;
+  }
+  .dansang-head .en{
+    font-family:"Gowun Batang",serif;font-size:13px;letter-spacing:.3em;
+    text-transform:uppercase;color:var(--teal);
+  }
+  .dansang-sub{margin:0 0 20px;color:var(--muted);font-size:14.5px;word-break:keep-all}
+  .dansang-list{display:grid;gap:14px}
+  .dansang-item{
+    background:var(--surface);border:1px solid var(--line);border-radius:18px;
+    padding:20px 24px;box-shadow:var(--shadow);
+  }
+  .dansang-item .d-date{
+    font-family:"Gowun Batang",serif;font-size:12.5px;letter-spacing:.18em;
+    color:var(--lotus);font-weight:700;display:block;margin-bottom:8px;
+  }
+  .dansang-item p{
+    margin:0;font-family:"Noto Serif KR",serif;font-size:16.5px;line-height:1.9;
+    color:var(--ink);word-break:keep-all;
+  }
+
   .foot{
     margin-top:40px;padding-top:20px;border-top:1px solid var(--line);
     display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
@@ -225,6 +251,7 @@
     <div class="brand">Reading List <span>·</span> 이은정</div>
     <nav aria-label="페이지 이동">
       <a href="#book-1">읽은 책</a>
+      <a href="#dansang">단상</a>
       <a href="#next">다음 기록</a>
     </nav>
   </div>
@@ -348,6 +375,28 @@
       <div>
         <h3 id="next-title">다음 책이 여기에 쌓입니다</h3>
         <p>새 책을 읽으면 <code>제목 / 지은이 / 읽은 날짜 / 생각 / 문장</code> 으로 알려주세요. 같은 모양으로 한 권씩 추가해 드릴게요.</p>
+      </div>
+    </section>
+
+    <section class="dansang" id="dansang" aria-labelledby="dansang-title">
+      <div class="dansang-head">
+        <h2 id="dansang-title">단상</h2>
+        <span class="en">Fragments</span>
+      </div>
+      <p class="dansang-sub">끊임없이 떠오르는 생각을 날짜와 함께 한두 줄씩 모아둡니다.</p>
+      <div class="dansang-list">
+        <article class="dansang-item">
+          <span class="d-date">2026.12.16</span>
+          <p>내 이름 걸고 하고 싶은 일. 기록 쌓는 거.</p>
+        </article>
+        <article class="dansang-item">
+          <span class="d-date">2026.12.14</span>
+          <p>타인은 지옥이다. 좋은 사람과 좋은 관계를 맺으며 살고 싶다.</p>
+        </article>
+        <article class="dansang-item">
+          <span class="d-date">2026.12.11</span>
+          <p>자기 인식에 오류가 있을지도 모른다는 것, 끊임없이 의심한다. 요즘 AI 시대에 느끼는 감정은 경이와 불안이다.</p>
+        </article>
       </div>
     </section>
   </main>
